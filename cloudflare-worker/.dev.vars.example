@@ -1,0 +1,8 @@
+# Copy to .dev.vars for `wrangler dev`. Never commit the real file.
+# In production these same names are Worker secrets, set with:
+#   npx wrangler secret put <NAME>
+APP_SECRET=
+BOT_TOKEN=
+TELEGRAM_WEBHOOK_SECRET=
+OWNER_TELEGRAM_ID=
+APNS_PRIVATE_KEY=

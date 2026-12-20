@@ -1,0 +1,92 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : ""
+      }
+    ]
+  },
+  "identifier" : "3D4C0E56",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "A1B2C301",
+      "localizations" : [
+        {
+          "description" : "Get 100 extra coins for hints and undos.",
+          "displayName" : "Pouch of Coins (100)",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.FizSort.Fizzsort.coins100",
+      "referenceName" : "100 Coins",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "A1B2C302",
+      "localizations" : [
+        {
+          "description" : "Get 500 coins to unlock chapters & hints.",
+          "displayName" : "Chest of Coins (500)",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.FizSort.Fizzsort.coins500",
+      "referenceName" : "500 Coins",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "6.99",
+      "familyShareable" : false,
+      "internalID" : "A1B2C303",
+      "localizations" : [
+        {
+          "description" : "Get 1500 coins for massive gameplay power.",
+          "displayName" : "Vault of Coins (1500)",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.FizSort.Fizzsort.coins1500",
+      "referenceName" : "1500 Coins",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : false,
+      "internalID" : "A1B2C304",
+      "localizations" : [
+        {
+          "description" : "Permanently remove all advertisements.",
+          "displayName" : "No Ads Pass",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.FizSort.Fizzsort.noads",
+      "referenceName" : "Remove Ads",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

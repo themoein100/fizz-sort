@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Secrets and deployment config: real values stay on your machine.
+# Copy the matching template or example file to create each one.
+Secrets.swift
+GoogleService-Info.plist
+wrangler.toml
+.env
+.env.*
+!.env.example
+.dev.vars
+*.p8
+*.p12
+*.pem
+*.cer
+*.mobileprovision
+
+# Worker state
+.wrangler/
+node_modules/

@@ -1,0 +1,43 @@
+# Copy to wrangler.toml (gitignored) and fill in your own values.
+name = "your-worker-name"
+main = "worker.js"
+compatibility_date = "2026-08-25"
+
+[triggers]
+# Scheduled announcements are stored with a UTC send time and dispatched by the
+# first tick that passes it, so the scheduler has to run at minute resolution.
+crons = ["* * * * *"]
+
+[[queues.producers]]
+binding = "PUSH_QUEUE"
+queue = "fizzsort-push"
+
+[[queues.consumers]]
+queue = "fizzsort-push"
+max_batch_size = 25
+max_batch_timeout = 5
+max_retries = 5
+dead_letter_queue = "fizzsort-push-dlq"
+
+[[kv_namespaces]]
+binding = "FIZZSORT_KV"
+id = "YOUR_KV_NAMESPACE_ID"
+
+[vars]
+# Team ID + bundle identifier: the "app id" App Attest binds keys to.
+APP_ATTEST_APP_ID = "YOUR_TEAM_ID.com.example.fizzsort"
+# "true" lets builds run from Xcode register. Only real App Store and TestFlight
+# installs can register while this is "false", so production stays on "false".
+APP_ATTEST_ALLOW_DEV = "false"
+APNS_TOPIC = "com.example.fizzsort"
+APNS_TEAM_ID = "YOUR_TEAM_ID"
+APNS_KEY_ID = "YOUR_APNS_KEY_ID"
+PUBLIC_WORKER_URL = "https://your-worker.example.com"
+
+# Never put these here. Set each with `npx wrangler secret put <NAME>`:
+#   APP_SECRET, BOT_TOKEN, TELEGRAM_WEBHOOK_SECRET, OWNER_TELEGRAM_ID,
+#   APNS_PRIVATE_KEY
+
+[observability]
+enabled = true
+head_sampling_rate = 1
